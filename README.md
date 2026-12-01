@@ -12,6 +12,7 @@
 | [豌豆内容对标（wandou-duibiao）](https://github.com/david-dy2026/wandou-duibiao) | 拆解同类账号的内容，把结果整理成飞书表格。 | [查看说明](https://github.com/david-dy2026/wandou-duibiao/blob/main/USAGE.md) |
 | [豌豆短视频卖点（wandou-maidian）](https://github.com/david-dy2026/wandou-maidian) | 提炼产品卖点，写一条能照着拍的短视频脚本。 | [查看说明](https://github.com/david-dy2026/wandou-maidian/blob/main/USAGE.md) |
 | [豌豆四视角审稿（wandou-shengao）](https://github.com/david-dy2026/wandou-shengao) | 用四个读者视角审稿，每条引用原文并给出可直接替换的句子。 | [查看说明](https://github.com/david-dy2026/wandou-shengao/blob/main/USAGE.md) |
+| [豌豆极简干货剪辑（wandou-jianji）](https://github.com/david-dy2026/wandou-jianji) | 豌豆平时极简干货口播剪辑风格（风格 1），含饱满宋体字幕、实证大截图快切、自动打码与豆包 ASR 脚本。 | [查看说明](https://github.com/david-dy2026/wandou-jianji/blob/main/SKILL.md) |
 
 ## 教程分类
 
