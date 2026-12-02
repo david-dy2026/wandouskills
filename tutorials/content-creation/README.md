@@ -14,10 +14,10 @@
 
 下面是已经公开的工具入口，可先查看各自的中文使用说明：
 
-- [豌豆图文教程](https://github.com/david-dy2026/wandou-jiaocheng)
-- [豌豆公众号改写](https://github.com/david-dy2026/wandou-gzh)
-- [豌豆内容对标](https://github.com/david-dy2026/wandou-duibiao)
-- [豌豆短视频卖点](https://github.com/david-dy2026/wandou-maidian)
+- [WD 图文教程](https://github.com/david-dy2026/wd-jiaocheng)
+- [WD 公众号改写](https://github.com/david-dy2026/wd-gzh)
+- [WD 内容对标](https://github.com/david-dy2026/wd-duibiao)
+- [WD 短视频卖点](https://github.com/david-dy2026/wd-maidian)
 
 ## 添加教程
 
