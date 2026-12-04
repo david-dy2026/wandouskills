@@ -22,6 +22,12 @@
 | [WD 极简风（wd-jianji）](https://github.com/david-dy2026/wd-jianji) | 风格 1：9:16 竖屏干货口播，含饱满宋体字幕、实证大截图快切、自动打码与豆包 ASR 脚本。 | [查看说明](https://github.com/david-dy2026/wd-jianji/blob/main/SKILL.md) |
 | [WD 杂志动画风（wd-zazhi）](https://github.com/david-dy2026/wd-zazhi) | 风格 2：4:3 横屏知识动画口播，内置「活力波点 A 版」与「圆形杂志 B 版」（支持 AB 混搭）。 | [查看说明](https://github.com/david-dy2026/wd-zazhi/blob/main/SKILL.md) |
 
+### 手工与图解类
+
+| 名称 | 用途 | 使用说明 |
+| --- | --- | --- |
+| [钩织图解（wd-gouzhi）](https://github.com/david-dy2026/wd-gouzhi) | 按参考图与尺寸设计钩织图解，核对结构、针数与长图PDF。 | [查看说明](https://github.com/david-dy2026/wd-gouzhi/blob/main/USAGE.md) |
+
 ## 教程分类
 
 [工具入门](./tutorials/getting-started/README.md) · [内容创作](./tutorials/content-creation/README.md) · [办公提效](./tutorials/productivity/README.md) · [Skill 安装与使用](./tutorials/skills/README.md)
